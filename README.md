@@ -162,6 +162,8 @@ dio-agent/
 │   ├── vulnerability-analysis/
 │   │   └── SKILL.md                   Skill de análise de vulnerabilidades (nova)
 │   └── ...                            Skills originais do DIO Agent
+- └── docs/
+    └── evidence/                      Imagens de evidencias dos teste realizados.
 ```
 
 ---
